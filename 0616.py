@@ -8,3 +8,5 @@ df = pd.read_csv(file_path)
 
 # 상위 5개 데이터 확인
 print(df.head())
+
+print(df.tail())
